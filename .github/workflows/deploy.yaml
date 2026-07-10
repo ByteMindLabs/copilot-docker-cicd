@@ -30,4 +30,4 @@ jobs:
           context: .
           file: .Dockerfile
           push: true
-          tags: docker.io/${{ toLower(secrets.DOCKERHUB_USERNAME) }}/copilot-docker-cicd:latest
+          tags: docker.io/${{ secrets.DOCKERHUB_USERNAME }}/copilot-docker-cicd:latest
