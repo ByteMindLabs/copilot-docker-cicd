@@ -27,5 +27,6 @@ jobs:
           context: .
           file: .Dockerfile
           push: true
-          tags: ghcr.io/${{ github.repository.toLower() }}:latest
+          tags: ghcr.io/bytemindlabs/copilot-docker-cicd:latest
+            
 
